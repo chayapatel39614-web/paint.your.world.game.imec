@@ -1,0 +1,6 @@
+{
+  "name": "Paint Your World",
+  "description": "An interactive creative digital painting studio and timed painting challenge game.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
